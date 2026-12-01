@@ -60,7 +60,7 @@ jobs:
           path: .
           format: spdx-json
           output-file: release/beautiflow.spdx.json
-      - uses: sigstore/cosign-installer@v4.1.2
+      - uses: sigstore/cosign-installer@v4.1.4
       - name: Sign checksum manifest with Sigstore
         run: cosign sign-blob --yes --bundle release/SHA256SUMS.sigstore.json release/SHA256SUMS
       - uses: softprops/action-gh-release@v3
